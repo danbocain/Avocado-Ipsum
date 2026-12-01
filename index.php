@@ -30,27 +30,24 @@ h2 { background-color: #eee; font-weight: normal; margin:0; padding:10px; font-s
 		ptags: true
 	};
 	var opts = $.extend({}, $.fn.lorem.defaults, options);
-	var min_num = 1;  
-	var max_num = 3; 
-	var diff = max_num-min_num+1 ; 
 	var howmany = opts.amount;
 	var lorem = new Array(5);
-	lorem[1] ="Avocado tortilla chicken. Ground beef taco spicy jalapeno sauce sour cream. Chimichanga avocado empanadas tortilla jalapenos. Red pepper guacamole spicy corn taco beef.  Avocado jalapeno tomato lime tacos. Mashed hass Avocado guacamole salsa dip. Carnitas tacos."; 
+	lorem[0] ="Avocado tortilla chicken. Ground beef taco spicy jalapeno sauce sour cream. Chimichanga avocado empanadas tortilla jalapenos. Red pepper guacamole spicy corn taco beef.  Avocado jalapeno tomato lime tacos. Mashed hass Avocado guacamole salsa dip. Carnitas tacos."; 
 	
-	lorem[2] ="Peach salsa nachos habanero peppers. Enchilada jalapeno sauce. Red pepper guacamole spicy corn taco beef. Refried bean avocado jalapeno lime zest. Mashed hass Avocado guacamole salsa dip. Nacho sour cream salsa avocado bean dip jalapeno. Tequila-lime, chicken quesadilla black beans. Creamy avocado chili chimichangas."; 
+	lorem[1] ="Peach salsa nachos habanero peppers. Enchilada jalapeno sauce. Red pepper guacamole spicy corn taco beef. Refried bean avocado jalapeno lime zest. Mashed hass Avocado guacamole salsa dip. Nacho sour cream salsa avocado bean dip jalapeno. Tequila-lime, chicken quesadilla black beans. Creamy avocado chili chimichangas."; 
 	
-	lorem[3] ="Refried bean avocado jalapeno lime zest. Taco pork enchiladas. Creamy avocado chili chimichangas. Peach salsa nachos habanero peppers. Baked avocado mango peach salsa tostadas. Peach salsa nachos habanero peppers. Chicken bean hot tamales chili sauce lime burrito. Red pepper guacamole spicy corn taco beef."; 
+	lorem[2] ="Refried bean avocado jalapeno lime zest. Taco pork enchiladas. Creamy avocado chili chimichangas. Peach salsa nachos habanero peppers. Baked avocado mango peach salsa tostadas. Peach salsa nachos habanero peppers. Chicken bean hot tamales chili sauce lime burrito. Red pepper guacamole spicy corn taco beef."; 
 	
-	lorem[4] ="Gordita avocado habanero Tamale tortilla nacho beef. Hot beef cheese tamales. Gooey zesty guacamole baked burrito. Avocado tequila chili. Chicken pork cheese tacos. Nacho beef chimichanga tortilla Avocado."; 
+	lorem[3] ="Gordita avocado habanero Tamale tortilla nacho beef. Hot beef cheese tamales. Gooey zesty guacamole baked burrito. Avocado tequila chili. Chicken pork cheese tacos. Nacho beef chimichanga tortilla Avocado."; 
 	
-	lorem[5] ="Ground beef taco spicy jalapeno sour cream. Avocado jalapeno tomato lime tacos. Taco burrito jalapeno avocado. Salsa enchiladas beans big green skin avocado. Mashed hass Avocado guacamole salsa dip. Carnitas tacos. Baked avocado mango peach salsa tostadas. Peach salsa nachos habanero peppers."; 
+	lorem[4] ="Ground beef taco spicy jalapeno sour cream. Avocado jalapeno tomato lime tacos. Taco burrito jalapeno avocado. Salsa enchiladas beans big green skin avocado. Mashed hass Avocado guacamole salsa dip. Carnitas tacos. Baked avocado mango peach salsa tostadas. Peach salsa nachos habanero peppers."; 
 	
 	
 	function makeipsum(){
 		var ipsum_text = "";
 		for (var i = 0; i < howmany; i++){
-			rnd_number=Math.floor(Math.random()*diff + min_num); 
-		if(options.ptags==true){
+			var rnd_number=Math.floor(Math.random()*lorem.length);
+		if(opts.ptags==true){
 			ipsum_text+="<p>";
 		}
 		ipsum_text+=lorem[rnd_number];
